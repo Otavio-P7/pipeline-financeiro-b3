@@ -1,0 +1,22 @@
+# Ambiente virtual
+venv/
+env/
+.env
+
+# Banco de dados (gerado pelo pipeline)
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
+
+# Streamlit
+.streamlit/
