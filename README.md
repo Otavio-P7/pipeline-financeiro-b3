@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 📈 Pipeline de Dados do Mercado Financeiro Brasileiro
 
 > Projeto de Engenharia de Dados
@@ -213,4 +212,3 @@ pipeline-financeiro-b3/
 =======
 # pipeline-financeiro-b3
 Pipeline ETL de ações da B3 — Python, pandas, SQLite, yfinance
->>>>>>> f79c1699357edde622295dbbb1f5fab4a9d5b1d4
